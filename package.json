@@ -1,0 +1,21 @@
+{
+  "name": "transferencia-apis",
+  "version": "1.0.0",
+  "description": "Actividades de transferencia del conocimiento - APIs REST",
+  "main": "transferencia.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "api",
+    "rest",
+    "fetch",
+    "sena"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
