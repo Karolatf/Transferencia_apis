@@ -37,7 +37,7 @@ export const ejercicio2 = async () => {
         //Ahora reviso o recorro cada comentario
         for (let comentario of comentarios){
             //Si el postId coincide con el id de la publicacion
-            if (comentario.postId === publicacion.id){
+            if (comentario.postId == publicacion.id){
                 //Aumento el contador de comentarios
                 numeroComentarios++;
             }

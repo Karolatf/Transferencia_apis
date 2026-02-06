@@ -37,7 +37,7 @@ export const ejercicio1 = async () => {
         //Revisamos o recorremos cada publicacion
         for (let publicacion of publicaciones){
             //Si el userId coincide con el id del usuario
-            if (publicacion.userId === usuario.id){
+            if (publicacion.userId == usuario.id){
                 //Aumentamos en 1 la cantidad de publicaciones
                 cantidadPublicaciones++;
             }

@@ -5,9 +5,9 @@ import { ejercicio4 } from "./modulos/Ejercicio4.js";
 
 
 //Llamadas a las funciones de los ejercicios
-ejercicio1();
-ejercicio2();
-ejercicio3(5);
-ejercicio4(1);               // No se puede eliminar
-ejercicio4(5);               // Se puede eliminar
-ejercicio4(15);              // No existe
+// ejercicio1();
+// ejercicio2();
+// ejercicio3(1);
+// ejercicio4(1);               // No se puede eliminar
+// ejercicio4(5);               // Se puede eliminar
+// ejercicio4(15);              // No existe
